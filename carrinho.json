@@ -1,0 +1,12 @@
+[
+    {
+        "produto": "Maçã",
+        "preco": 1.5,
+        "qtd": 10
+    },
+    {
+        "produto": "Banana",
+        "preco": 1.2,
+        "qtd": 7
+    }
+]
